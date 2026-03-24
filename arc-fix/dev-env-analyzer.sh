@@ -13,11 +13,44 @@ YELLOW='\033[1;33m'
 BLUE='\033[0;34m'
 NC='\033[0m'
 
+# Detect shell dynamically
+detect_shell() {
+    local shell_name
+    shell_name=$(basename "$SHELL")
+
+    case "$shell_name" in
+        bash)
+            # Check for .bash_profile first (macOS), then .bashrc
+            if [ -f "$HOME/.bash_profile" ]; then
+                echo "$HOME/.bash_profile"
+            else
+                echo "$HOME/.bashrc"
+            fi
+            ;;
+        zsh)
+            echo "$HOME/.zshrc"
+            ;;
+        ksh|mksh)
+            echo "$HOME/.kshrc"
+            ;;
+        fish)
+            echo "$HOME/.config/fish/config.fish"
+            ;;
+        *)
+            # Default to .profile for unknown shells
+            echo "$HOME/.profile"
+            ;;
+    esac
+}
+
+SHELL_CONFIG=$(detect_shell)
+SHELL_NAME=$(basename "$SHELL")
 RUN_DATE=$(date)
 REPORT_FILE="$HOME/dev-env-analysis-$(date +%Y%m%d-%H%M%S).txt"
 
 echo "========================================="
 echo "Development Environment Analysis"
+echo "Shell: $SHELL_NAME | Config: $SHELL_CONFIG"
 echo "Date: $RUN_DATE"
 echo "========================================="
 echo ""
@@ -174,7 +207,7 @@ else
 
     echo "To organize your development environment, you can:"
     echo "  1. Run the interactive organizer script: ~/code/arc-fix/dev-env-organizer.sh"
-    echo "  2. Or manually move directories and update your ~/.zshrc file"
+    echo "  2. Or manually move directories and update your $SHELL_CONFIG file"
 fi
 
 echo ""

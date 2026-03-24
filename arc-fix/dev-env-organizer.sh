@@ -14,6 +14,36 @@ YELLOW='\033[1;33m'
 BLUE='\033[0;34m'
 NC='\033[0m'
 
+# Detect shell dynamically
+detect_shell() {
+    local shell_name
+    shell_name=$(basename "$SHELL")
+
+    case "$shell_name" in
+        bash)
+            # Check for .bash_profile first (macOS), then .bashrc
+            if [ -f "$HOME/.bash_profile" ]; then
+                echo "$HOME/.bash_profile"
+            else
+                echo "$HOME/.bashrc"
+            fi
+            ;;
+        zsh)
+            echo "$HOME/.zshrc"
+            ;;
+        ksh|mksh)
+            echo "$HOME/.kshrc"
+            ;;
+        fish)
+            echo "$HOME/.config/fish/config.fish"
+            ;;
+        *)
+            # Default to .profile for unknown shells
+            echo "$HOME/.profile"
+            ;;
+    esac
+}
+
 echo "========================================="
 echo "Development Environment Organizer"
 echo "========================================="
@@ -23,13 +53,19 @@ echo "directories under ~/code/ for better organization."
 echo ""
 
 # Backup shell config
-SHELL_CONFIG="$HOME/.zshrc"
+SHELL_CONFIG=$(detect_shell)
+SHELL_NAME=$(basename "$SHELL")
+
+echo "Detected shell: $SHELL_NAME"
+echo "Using config: $SHELL_CONFIG"
+echo ""
+
 if [ -f "$SHELL_CONFIG" ]; then
     BACKUP_FILE="${SHELL_CONFIG}.backup-$(date +%Y%m%d-%H%M%S)"
     cp "$SHELL_CONFIG" "$BACKUP_FILE"
     echo -e "${GREEN}✓${NC} Created backup: $BACKUP_FILE"
 else
-    echo -e "${YELLOW}⚠${NC} No ~/.zshrc found, will create one"
+    echo -e "${YELLOW}⚠${NC} No $SHELL_CONFIG found, will create one"
 fi
 echo ""
 
