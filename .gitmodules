@@ -1,0 +1,3 @@
+[submodule "one-page-app"]
+	path = one-page-app
+	url = git@github.com:aledlie/one-page-app.git
