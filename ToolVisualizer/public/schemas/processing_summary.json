@@ -1,0 +1,45 @@
+{
+  "timestamp": "2025-11-08T21:34:27.784999",
+  "generator": "EnhancedSchemaGenerator",
+  "version": "2.0.0",
+  "total_directories": 2,
+  "successful": 2,
+  "failed": 0,
+  "not_found": 0,
+  "results": [
+    {
+      "directory": "/Users/alyshialedlie/code/ISInternal",
+      "status": "success",
+      "schema_file": "/Users/alyshialedlie/code/ISInternal/ToolVisualizer/is_schemas/ISInternal_schema.json",
+      "stats": {
+        "totalFiles": 1782,
+        "totalDirectories": 373,
+        "totalSize": 91375653,
+        "totalSizeHuman": "87.14 MB",
+        "totalLinesOfCode": 250020,
+        "fileTypeDistribution": {
+          "Markup (Markdown)": 1
+        },
+        "languageDistribution": {},
+        "subdirectoryCount": 31
+      }
+    },
+    {
+      "directory": "/Users/alyshialedlie/code/IntegrityStudioClients",
+      "status": "success",
+      "schema_file": "/Users/alyshialedlie/code/ISInternal/ToolVisualizer/is_schemas/IntegrityStudioClients_schema.json",
+      "stats": {
+        "totalFiles": 658,
+        "totalDirectories": 67,
+        "totalSize": 22253409,
+        "totalSizeHuman": "21.22 MB",
+        "totalLinesOfCode": 18951,
+        "fileTypeDistribution": {
+          "Markup (Markdown)": 1
+        },
+        "languageDistribution": {},
+        "subdirectoryCount": 6
+      }
+    }
+  ]
+}

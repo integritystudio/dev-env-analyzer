@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "xcontrollers": {
+      "command": "node",
+      "args": [
+        "/Users/alyshialedlie/code/ISInternal/x-controllers/mcp-server/build/index.js"
+      ]
+    }
+  }
+}

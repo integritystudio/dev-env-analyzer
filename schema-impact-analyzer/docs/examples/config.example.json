@@ -1,0 +1,25 @@
+{
+  "website": "https://example.com",
+  "outputDir": "./reports",
+  "timeout": 10000,
+  "userAgent": "Schema Impact Analyzer/1.0",
+  "monthlyTraffic": 1500,
+  "includePerformance": true,
+  "includeBusiness": true,
+  "customWeights": {
+    "seo": 0.4,
+    "llm": 0.3,
+    "performance": 0.3
+  },
+  "businessMetrics": {
+    "averageOrderValue": 50,
+    "conversionRate": 0.02,
+    "customerLifetimeValue": 200
+  },
+  "reportSettings": {
+    "includeSchemaDetails": true,
+    "includeRecommendations": true,
+    "includeBusinessProjections": true,
+    "theme": "default"
+  }
+}

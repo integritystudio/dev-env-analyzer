@@ -1,0 +1,159 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "IntegrityStudioClients",
+      "codeRepository": "/Users/alyshialedlie/code/IntegrityStudioClients",
+      "programmingLanguage": [],
+      "description": "Code repository containing 658 files across 67 directories with 18,951 lines of code",
+      "dateCreated": "2025-10-28T11:09:05.275944",
+      "dateModified": "2025-10-28T11:09:05.275944",
+      "encodingFormat": "application/x-directory",
+      "fileSize": "22253409 bytes",
+      "additionalType": "CodeRepository"
+    },
+    {
+      "@type": "Dataset",
+      "name": "IntegrityStudioClients Directory Index",
+      "description": "Comprehensive recursive index with 18,951 lines of code",
+      "dateCreated": "2025-11-08T21:34:27.784494",
+      "creator": {
+        "@type": "Person",
+        "name": "Alyshia Ledlie"
+      },
+      "distribution": {
+        "@type": "DataDownload",
+        "encodingFormat": "application/json",
+        "contentUrl": "/Users/alyshialedlie/code/ISInternal/ToolVisualizer/is_schemas/IntegrityStudioClients_schema.json"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "IntegrityStudioClients",
+      "description": "Software project with 0 programming languages",
+      "dateCreated": "2025-10-28T11:09:05.275944",
+      "dateModified": "2025-10-28T11:09:05.275944",
+      "author": {
+        "@type": "Person",
+        "name": "Alyshia Ledlie"
+      },
+      "hasPart": [
+        {
+          "@type": "DigitalDocument",
+          "name": "Markup (Markdown) files",
+          "numberOfItems": 1
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "generatedAt": "2025-11-08T21:34:27.784533",
+    "generator": "EnhancedSchemaGenerator",
+    "version": "2.0.0",
+    "features": [
+      "git_integration",
+      "dependency_analysis",
+      "contributor_metrics",
+      "code_metrics",
+      "recursive_analysis"
+    ]
+  },
+  "statistics": {
+    "totalFiles": 658,
+    "totalDirectories": 67,
+    "totalSize": 22253409,
+    "totalSizeHuman": "21.22 MB",
+    "totalLinesOfCode": 18951,
+    "fileTypeDistribution": {
+      "Markup (Markdown)": 1
+    },
+    "languageDistribution": {},
+    "subdirectoryCount": 6
+  },
+  "directoryStructure": {
+    "subdirectories": [
+      {
+        "name": "Leora",
+        "path": "Leora",
+        "depth": 1,
+        "stats": {
+          "files": 343,
+          "dirs": 20,
+          "size": 20261881,
+          "languages": [
+            "Shell",
+            "JavaScript"
+          ],
+          "linesOfCode": 3177
+        }
+      },
+      {
+        "name": "fisterra",
+        "path": "fisterra",
+        "depth": 1,
+        "stats": {
+          "files": 166,
+          "dirs": 13,
+          "size": 1068405,
+          "languages": [
+            "Python"
+          ],
+          "linesOfCode": 11087
+        }
+      },
+      {
+        "name": "InspiredMovement",
+        "path": "InspiredMovement",
+        "depth": 1,
+        "stats": {
+          "files": 67,
+          "dirs": 7,
+          "size": 301697,
+          "languages": [
+            "JavaScript"
+          ],
+          "linesOfCode": 2718
+        }
+      },
+      {
+        "name": "ATXMovementAlliance",
+        "path": "ATXMovementAlliance",
+        "depth": 1,
+        "stats": {
+          "files": 59,
+          "dirs": 14,
+          "size": 539344,
+          "languages": [],
+          "linesOfCode": 1757
+        }
+      },
+      {
+        "name": "luis-landscaping",
+        "path": "luis-landscaping",
+        "depth": 1,
+        "stats": {
+          "files": 22,
+          "dirs": 7,
+          "size": 77451,
+          "languages": [
+            "TypeScript"
+          ],
+          "linesOfCode": 212
+        }
+      },
+      {
+        "name": "convergence",
+        "path": "convergence",
+        "depth": 1,
+        "stats": {
+          "files": 0,
+          "dirs": 0,
+          "size": 0,
+          "languages": [],
+          "linesOfCode": 0
+        }
+      }
+    ]
+  }
+}

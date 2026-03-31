@@ -1,0 +1,19 @@
+{
+  "name": "is_test-hubspot-app",
+  "version": "0.1.0",
+  "description": "HubSpot private app with UI extensions",
+  "license": "MIT",
+  "private": true,
+  "workspaces": [
+    "src/app/cards",
+    "src/app/settings"
+  ],
+  "dependencies": {
+    "@hubspot/ui-extensions": "latest",
+    "react": "^18.2.0"
+  },
+  "devDependencies": {
+    "eslint": "^9.37.0",
+    "typescript": "^5.3.3"
+  }
+}

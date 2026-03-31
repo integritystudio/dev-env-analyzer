@@ -1,0 +1,7 @@
+{
+  "uid": "scim-is_test",
+  "type": "scim",
+  "config": {
+    "roleSyncEnabled": false
+  }
+}

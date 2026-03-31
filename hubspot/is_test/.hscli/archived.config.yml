@@ -1,0 +1,14 @@
+defaultPortal: integrity-studio
+portals:
+  - name: integrity-studio
+    portalId: 243938820
+    env: prod
+    authType: personalaccesskey
+    auth:
+      tokenInfo:
+        accessToken: >-
+          YOUR_HUBSPOT_ACCESS_TOKEN
+        expiresAt: '2025-11-07T03:01:44.571Z'
+    accountType: STANDARD
+    personalAccessKey: >-
+      YOUR_HUBSPOT_PERSONAL_ACCESS_KEY

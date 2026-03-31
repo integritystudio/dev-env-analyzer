@@ -1,0 +1,36 @@
+{
+  "name": "@integritystudio/xcontrollers-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for secure cross-controller (server-to-client) data passing patterns",
+  "type": "module",
+  "bin": {
+    "xcontrollers-mcp": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc && chmod +x build/index.js",
+    "watch": "tsc --watch",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "security",
+    "xss",
+    "csp",
+    "server-to-client",
+    "cross-controller",
+    "data-passing"
+  ],
+  "author": "Integrity Studio",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "@sentry/node": "^8.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

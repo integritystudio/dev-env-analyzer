@@ -1,0 +1,46 @@
+{
+  "name": "schema-impact-analyzer",
+  "version": "1.0.0",
+  "description": "Universal Schema.org Impact Analyzer - Analyze structured data implementation and its impact on SEO, LLM compatibility, and performance",
+  "main": "src/schema-impact-analyzer.js",
+  "bin": {
+    "schema-analyzer": "./src/schema-impact-analyzer.js"
+  },
+  "scripts": {
+    "test": "node tests/test-analyzer.js",
+    "analyze": "node src/schema-impact-analyzer.js",
+    "install-global": "npm install -g .",
+    "demo": "node src/schema-impact-analyzer.js --url https://schema.org --format both"
+  },
+  "keywords": [
+    "schema.org",
+    "seo",
+    "structured-data",
+    "json-ld",
+    "microdata",
+    "rdfa",
+    "search-engine-optimization",
+    "llm",
+    "ai-compatibility",
+    "performance-analysis",
+    "website-analysis"
+  ],
+  "author": "Claude Code",
+  "license": "MIT",
+  "dependencies": {
+    "@sentry/node": "^8.0.0",
+    "jsdom": "^22.0.0"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/schema-impact-analyzer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/schema-impact-analyzer/issues"
+  },
+  "homepage": "https://github.com/your-username/schema-impact-analyzer#readme"
+}

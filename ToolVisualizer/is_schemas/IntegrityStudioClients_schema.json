@@ -1,0 +1,165 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "IntegrityStudioClients",
+      "codeRepository": "/Users/alyshialedlie/code/IntegrityStudioClients",
+      "programmingLanguage": [],
+      "description": "Code repository containing 816 files across 77 directories with 22,764 lines of code",
+      "dateCreated": "2025-11-08T23:06:32.828778",
+      "dateModified": "2025-11-08T23:06:32.828778",
+      "encodingFormat": "application/x-directory",
+      "fileSize": "48053925 bytes",
+      "additionalType": "CodeRepository"
+    },
+    {
+      "@type": "Dataset",
+      "name": "IntegrityStudioClients Directory Index",
+      "description": "Comprehensive recursive index with 22,764 lines of code",
+      "dateCreated": "2025-11-24T18:03:58.600456",
+      "creator": {
+        "@type": "Person",
+        "name": "Alyshia Ledlie"
+      },
+      "distribution": {
+        "@type": "DataDownload",
+        "encodingFormat": "application/json",
+        "contentUrl": "/Users/alyshialedlie/code/ISInternal/ToolVisualizer/is_schemas/IntegrityStudioClients_schema.json"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "IntegrityStudioClients",
+      "description": "Software project with 0 programming languages",
+      "dateCreated": "2025-11-08T23:06:32.828778",
+      "dateModified": "2025-11-08T23:06:32.828778",
+      "author": {
+        "@type": "Person",
+        "name": "Alyshia Ledlie"
+      },
+      "hasPart": [
+        {
+          "@type": "DigitalDocument",
+          "name": "Markup (Markdown) files",
+          "numberOfItems": 1
+        },
+        {
+          "@type": "DigitalDocument",
+          "name": "Markup (XML) files",
+          "numberOfItems": 1
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "generatedAt": "2025-11-24T18:03:58.600490",
+    "generator": "EnhancedSchemaGenerator",
+    "version": "2.0.0",
+    "features": [
+      "git_integration",
+      "dependency_analysis",
+      "contributor_metrics",
+      "code_metrics",
+      "recursive_analysis"
+    ]
+  },
+  "statistics": {
+    "totalFiles": 816,
+    "totalDirectories": 77,
+    "totalSize": 48053925,
+    "totalSizeHuman": "45.83 MB",
+    "totalLinesOfCode": 22764,
+    "fileTypeDistribution": {
+      "Markup (Markdown)": 1,
+      "Markup (XML)": 1
+    },
+    "languageDistribution": {},
+    "subdirectoryCount": 6
+  },
+  "directoryStructure": {
+    "subdirectories": [
+      {
+        "name": "Leora",
+        "path": "Leora",
+        "depth": 1,
+        "stats": {
+          "files": 436,
+          "dirs": 30,
+          "size": 36233522,
+          "languages": [
+            "Shell",
+            "Python"
+          ],
+          "linesOfCode": 6664
+        }
+      },
+      {
+        "name": "fisterra",
+        "path": "fisterra",
+        "depth": 1,
+        "stats": {
+          "files": 188,
+          "dirs": 13,
+          "size": 2920594,
+          "languages": [
+            "Python"
+          ],
+          "linesOfCode": 11413
+        }
+      },
+      {
+        "name": "InspiredMovement",
+        "path": "InspiredMovement",
+        "depth": 1,
+        "stats": {
+          "files": 78,
+          "dirs": 7,
+          "size": 798652,
+          "languages": [
+            "JavaScript"
+          ],
+          "linesOfCode": 2718
+        }
+      },
+      {
+        "name": "ATXMovementAlliance",
+        "path": "ATXMovementAlliance",
+        "depth": 1,
+        "stats": {
+          "files": 77,
+          "dirs": 14,
+          "size": 1444022,
+          "languages": [],
+          "linesOfCode": 1757
+        }
+      },
+      {
+        "name": "luis-landscaping",
+        "path": "luis-landscaping",
+        "depth": 1,
+        "stats": {
+          "files": 34,
+          "dirs": 7,
+          "size": 189719,
+          "languages": [
+            "TypeScript"
+          ],
+          "linesOfCode": 212
+        }
+      },
+      {
+        "name": "convergence",
+        "path": "convergence",
+        "depth": 1,
+        "stats": {
+          "files": 1,
+          "dirs": 0,
+          "size": 1693,
+          "languages": [],
+          "linesOfCode": 0
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+
+# Build output
+build/
+dist/
+*.js.map
+
+# Environment and credentials
+.env
+.env.local
+.env.*.local
+gcp-oauth.keys.json
+tokens.json
+
+# User-specific files
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+coverage/
+.nyc_output/
+*.lcov
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# OS files
+Thumbs.db
+
+# Repomix output (generated files)
+repomix-output.xml
+
+# Personal files
+BACHATA_*.md

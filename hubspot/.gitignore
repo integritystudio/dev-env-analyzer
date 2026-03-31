@@ -1,0 +1,10 @@
+# HubSpot Configuration with Credentials
+*.hubspot.config.yml
+archived.hubspot.config.yml
+
+# Repomix outputs
+repomix-output.xml
+*.repomix.xml
+
+# IDE files
+.DS_Store

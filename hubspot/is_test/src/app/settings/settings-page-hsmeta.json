@@ -1,0 +1,7 @@
+{
+  "uid": "settings-is_test",
+  "type": "settings",
+  "config": {
+    "entrypoint": "/app/settings/SettingsPage.tsx"
+  }
+}

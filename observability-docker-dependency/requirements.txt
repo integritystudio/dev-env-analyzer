@@ -1,0 +1,16 @@
+# Core dependencies
+claude-agent-sdk>=0.1.51
+python-dotenv>=1.2.2
+
+# Web framework (for future API endpoints)
+fastapi>=0.135.2
+uvicorn[standard]>=0.42.0
+
+# MCP support
+mcp>=1.26.0
+
+# Development dependencies (optional)
+pytest>=9.0.2
+black>=26.3.1
+pylint>=4.0.5
+mypy>=1.19.1

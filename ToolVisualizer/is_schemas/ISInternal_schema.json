@@ -1,0 +1,488 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "ISInternal",
+      "codeRepository": "/Users/alyshialedlie/code/ISInternal",
+      "programmingLanguage": [
+        "Shell"
+      ],
+      "description": "Code repository containing 2,033 files across 415 directories with 252,639 lines of code",
+      "dateCreated": "2025-11-17T02:15:33.783082",
+      "dateModified": "2025-11-17T02:15:33.783082",
+      "encodingFormat": "application/x-directory",
+      "fileSize": "125066560 bytes",
+      "additionalType": "CodeRepository"
+    },
+    {
+      "@type": "Dataset",
+      "name": "ISInternal Directory Index",
+      "description": "Comprehensive recursive index with 252,639 lines of code",
+      "dateCreated": "2025-11-24T18:03:57.229472",
+      "creator": {
+        "@type": "Person",
+        "name": "Alyshia Ledlie"
+      },
+      "distribution": {
+        "@type": "DataDownload",
+        "encodingFormat": "application/json",
+        "contentUrl": "/Users/alyshialedlie/code/ISInternal/ToolVisualizer/is_schemas/ISInternal_schema.json"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "ISInternal",
+      "description": "Software project with 1 programming languages",
+      "dateCreated": "2025-11-17T02:15:33.783082",
+      "dateModified": "2025-11-17T02:15:33.783082",
+      "author": {
+        "@type": "Person",
+        "name": "Alyshia Ledlie"
+      },
+      "hasPart": [
+        {
+          "@type": "DigitalDocument",
+          "name": "Source Code (Shell) files",
+          "numberOfItems": 1
+        },
+        {
+          "@type": "DigitalDocument",
+          "name": "Markup (Markdown) files",
+          "numberOfItems": 2
+        },
+        {
+          "@type": "DigitalDocument",
+          "name": "Markup (XML) files",
+          "numberOfItems": 1
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "generatedAt": "2025-11-24T18:03:57.229506",
+    "generator": "EnhancedSchemaGenerator",
+    "version": "2.0.0",
+    "features": [
+      "git_integration",
+      "dependency_analysis",
+      "contributor_metrics",
+      "code_metrics",
+      "recursive_analysis"
+    ]
+  },
+  "statistics": {
+    "totalFiles": 2033,
+    "totalDirectories": 415,
+    "totalSize": 125066560,
+    "totalSizeHuman": "119.27 MB",
+    "totalLinesOfCode": 252639,
+    "fileTypeDistribution": {
+      "Source Code (Shell)": 1,
+      "Markup (Markdown)": 2,
+      "Markup (XML)": 1
+    },
+    "languageDistribution": {
+      "Shell": 1
+    },
+    "subdirectoryCount": 30
+  },
+  "directoryStructure": {
+    "subdirectories": [
+      {
+        "name": "mcp-oauth-gateway",
+        "path": "mcp-oauth-gateway",
+        "depth": 1,
+        "stats": {
+          "files": 473,
+          "dirs": 53,
+          "size": 3982973,
+          "languages": [
+            "Python"
+          ],
+          "linesOfCode": 42352
+        }
+      },
+      {
+        "name": "mcp-server-cloudflare",
+        "path": "mcp-server-cloudflare",
+        "depth": 1,
+        "stats": {
+          "files": 429,
+          "dirs": 90,
+          "size": 6533110,
+          "languages": [
+            "TypeScript"
+          ],
+          "linesOfCode": 127057
+        }
+      },
+      {
+        "name": "bots-google-calendar-mcp",
+        "path": "bots-google-calendar-mcp",
+        "depth": 1,
+        "stats": {
+          "files": 179,
+          "dirs": 31,
+          "size": 5100766,
+          "languages": [
+            "TypeScript"
+          ],
+          "linesOfCode": 15885
+        }
+      },
+      {
+        "name": "bot-army-google-calendar-mcp",
+        "path": "bot-army-google-calendar-mcp",
+        "depth": 1,
+        "stats": {
+          "files": 146,
+          "dirs": 29,
+          "size": 1899478,
+          "languages": [
+            "TypeScript"
+          ],
+          "linesOfCode": 15885
+        }
+      },
+      {
+        "name": "calendarmanager-google-calendar-mcp",
+        "path": "calendarmanager-google-calendar-mcp",
+        "depth": 1,
+        "stats": {
+          "files": 130,
+          "dirs": 26,
+          "size": 1792539,
+          "languages": [
+            "TypeScript"
+          ],
+          "linesOfCode": 15608
+        }
+      },
+      {
+        "name": "RepoViz",
+        "path": "RepoViz",
+        "depth": 1,
+        "stats": {
+          "files": 111,
+          "dirs": 26,
+          "size": 2779116,
+          "languages": [],
+          "linesOfCode": 5004
+        }
+      },
+      {
+        "name": "1mcpserver",
+        "path": "1mcpserver",
+        "depth": 1,
+        "stats": {
+          "files": 50,
+          "dirs": 17,
+          "size": 16738946,
+          "languages": [],
+          "linesOfCode": 661
+        }
+      },
+      {
+        "name": "schema-org-mcp",
+        "path": "schema-org-mcp",
+        "depth": 1,
+        "stats": {
+          "files": 49,
+          "dirs": 6,
+          "size": 14960493,
+          "languages": [
+            "Shell"
+          ],
+          "linesOfCode": 6294
+        }
+      },
+      {
+        "name": "sodapy",
+        "path": "sodapy",
+        "depth": 1,
+        "stats": {
+          "files": 46,
+          "dirs": 9,
+          "size": 5436152,
+          "languages": [],
+          "linesOfCode": 1228
+        }
+      },
+      {
+        "name": "arc-fix",
+        "path": "arc-fix",
+        "depth": 1,
+        "stats": {
+          "files": 44,
+          "dirs": 6,
+          "size": 925703,
+          "languages": [
+            "Shell"
+          ],
+          "linesOfCode": 4980
+        }
+      },
+      {
+        "name": "Webscraper",
+        "path": "Webscraper",
+        "depth": 1,
+        "stats": {
+          "files": 42,
+          "dirs": 9,
+          "size": 617885,
+          "languages": [
+            "JavaScript",
+            "TypeScript"
+          ],
+          "linesOfCode": 1630
+        }
+      },
+      {
+        "name": "temporal-mcp",
+        "path": "temporal-mcp",
+        "depth": 1,
+        "stats": {
+          "files": 31,
+          "dirs": 13,
+          "size": 25257974,
+          "languages": [
+            "Shell"
+          ],
+          "linesOfCode": 1228
+        }
+      },
+      {
+        "name": "linkedin-mcpserver",
+        "path": "linkedin-mcpserver",
+        "depth": 1,
+        "stats": {
+          "files": 30,
+          "dirs": 7,
+          "size": 199323,
+          "languages": [
+            "JavaScript"
+          ],
+          "linesOfCode": 1380
+        }
+      },
+      {
+        "name": "x-controllers",
+        "path": "x-controllers",
+        "depth": 1,
+        "stats": {
+          "files": 25,
+          "dirs": 4,
+          "size": 398156,
+          "languages": [],
+          "linesOfCode": 1161
+        }
+      },
+      {
+        "name": "analyticsbot-indeed-mcp",
+        "path": "analyticsbot-indeed-mcp",
+        "depth": 1,
+        "stats": {
+          "files": 25,
+          "dirs": 5,
+          "size": 76316,
+          "languages": [
+            "Python"
+          ],
+          "linesOfCode": 942
+        }
+      },
+      {
+        "name": "schema-impact-analyzer",
+        "path": "schema-impact-analyzer",
+        "depth": 1,
+        "stats": {
+          "files": 24,
+          "dirs": 5,
+          "size": 158534,
+          "languages": [],
+          "linesOfCode": 1205
+        }
+      },
+      {
+        "name": "tailscale-mcp-server",
+        "path": "tailscale-mcp-server",
+        "depth": 1,
+        "stats": {
+          "files": 22,
+          "dirs": 8,
+          "size": 229525,
+          "languages": [],
+          "linesOfCode": 1434
+        }
+      },
+      {
+        "name": "calendarmanager-discord-mcp",
+        "path": "calendarmanager-discord-mcp",
+        "depth": 1,
+        "stats": {
+          "files": 21,
+          "dirs": 6,
+          "size": 97001,
+          "languages": [],
+          "linesOfCode": 739
+        }
+      },
+      {
+        "name": "PerformanceTest",
+        "path": "PerformanceTest",
+        "depth": 1,
+        "stats": {
+          "files": 20,
+          "dirs": 0,
+          "size": 668060,
+          "languages": [
+            "JavaScript",
+            "Shell"
+          ],
+          "linesOfCode": 4801
+        }
+      },
+      {
+        "name": "Schema",
+        "path": "Schema",
+        "depth": 1,
+        "stats": {
+          "files": 19,
+          "dirs": 4,
+          "size": 248388,
+          "languages": [
+            "Shell"
+          ],
+          "linesOfCode": 675
+        }
+      },
+      {
+        "name": "calendarmanager-perplexity-mcp",
+        "path": "calendarmanager-perplexity-mcp",
+        "depth": 1,
+        "stats": {
+          "files": 17,
+          "dirs": 1,
+          "size": 1004420,
+          "languages": [
+            "TypeScript"
+          ],
+          "linesOfCode": 277
+        }
+      },
+      {
+        "name": "IntegrityMonitor",
+        "path": "IntegrityMonitor",
+        "depth": 1,
+        "stats": {
+          "files": 17,
+          "dirs": 6,
+          "size": 123889,
+          "languages": [],
+          "linesOfCode": 79
+        }
+      },
+      {
+        "name": "linkedinMCP",
+        "path": "linkedinMCP",
+        "depth": 1,
+        "stats": {
+          "files": 16,
+          "dirs": 3,
+          "size": 123915,
+          "languages": [],
+          "linesOfCode": 534
+        }
+      },
+      {
+        "name": "hubspot",
+        "path": "hubspot",
+        "depth": 1,
+        "stats": {
+          "files": 14,
+          "dirs": 7,
+          "size": 32742,
+          "languages": [],
+          "linesOfCode": 44
+        }
+      },
+      {
+        "name": "observability",
+        "path": "observability",
+        "depth": 1,
+        "stats": {
+          "files": 11,
+          "dirs": 5,
+          "size": 19674,
+          "languages": [
+            "Python"
+          ],
+          "linesOfCode": 134
+        }
+      },
+      {
+        "name": "ToolVisualizer",
+        "path": "ToolVisualizer",
+        "depth": 1,
+        "stats": {
+          "files": 11,
+          "dirs": 5,
+          "size": 629489,
+          "languages": [
+            "Shell"
+          ],
+          "linesOfCode": 12
+        }
+      },
+      {
+        "name": "discordmcp",
+        "path": "discordmcp",
+        "depth": 1,
+        "stats": {
+          "files": 10,
+          "dirs": 1,
+          "size": 95559,
+          "languages": [],
+          "linesOfCode": 300
+        }
+      },
+      {
+        "name": "porkbun-mcp-server",
+        "path": "porkbun-mcp-server",
+        "depth": 1,
+        "stats": {
+          "files": 9,
+          "dirs": 2,
+          "size": 123461,
+          "languages": [],
+          "linesOfCode": 841
+        }
+      },
+      {
+        "name": "singlesitescraper-discordmcp",
+        "path": "singlesitescraper-discordmcp",
+        "depth": 1,
+        "stats": {
+          "files": 8,
+          "dirs": 1,
+          "size": 48946,
+          "languages": [],
+          "linesOfCode": 212
+        }
+      },
+      {
+        "name": "mongodb",
+        "path": "mongodb",
+        "depth": 1,
+        "stats": {
+          "files": 0,
+          "dirs": 0,
+          "size": 0,
+          "languages": [],
+          "linesOfCode": 0
+        }
+      }
+    ]
+  }
+}
