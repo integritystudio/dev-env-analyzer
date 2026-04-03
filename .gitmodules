@@ -1,3 +1,6 @@
 [submodule "one-page-app"]
 	path = one-page-app
 	url = git@github.com:aledlie/one-page-app.git
+[submodule "firefly-finance"]
+	path = firefly-finance
+	url = git@github.com:aledlie/firefly-iii.git
