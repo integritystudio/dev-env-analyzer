@@ -10,21 +10,12 @@
         "dev",
         "--",
         "node",
-        "/Users/alyshialedlie/code/ISInternal/linkedin-mcpserver/build/index.js"
+        "/Users/alyshialedlie/code/is-internal/linkedin-mcpserver/build/index.js"
       ]
     },
     "linkedinMCP": {
-      "command": "doppler",
-      "args": [
-        "run",
-        "--project",
-        "integrity-studio",
-        "--config",
-        "dev",
-        "--",
-        "node",
-        "/Users/alyshialedlie/code/ISInternal/linkedinMCP/build/index.js"
-      ]
+      "type": "sse",
+      "url": "http://localhost:3001/sse"
     }
   }
 }
