@@ -3,6 +3,9 @@ import { AccessToken3LResponse } from "linkedin-api-client";
 import jwt from "jsonwebtoken";
 import { randomUUID } from "crypto";
 import { Session } from "./SessionsStore.js";
+import { JsonFileStore } from "./JsonFileStore.js";
+
+const TOKENS_FILE_NAME = "tokens.json";
 
 type AccessTokenPayload = {
   jti: string;
@@ -12,20 +15,24 @@ type AccessTokenPayload = {
   scopes?: string[];
 };
 
+type StoredTokens = {
+  mcpServerToken: OAuthTokens;
+  linkedinTokens: OAuthTokens;
+};
+
 export class TokensStore {
-  private _tokensById: Record<
-    string,
-    {
-      mcpServerToken: OAuthTokens;
-      linkedinTokens: OAuthTokens;
-    }
-  > = {};
+  private _file = new JsonFileStore<StoredTokens>(TOKENS_FILE_NAME);
+  private _tokensById = this._file.load();
 
   private _TOKEN_DURATION_MINUTES = 60;
   private _jwtSecret: string;
 
   constructor() {
-    this._jwtSecret = process.env.JWT_SECRET as string;
+    const jwtSecret = process.env.JWT_SECRET;
+    if (!jwtSecret) {
+      throw new Error("JWT_SECRET is not set");
+    }
+    this._jwtSecret = jwtSecret;
   }
 
   public getTokens = (id: string) => this._tokensById[id];
@@ -56,6 +63,7 @@ export class TokensStore {
       },
       linkedinTokens: { ...linkedinTokens, token_type: "Bearer" },
     };
+    this._file.save(this._tokensById);
 
     return { id };
   };

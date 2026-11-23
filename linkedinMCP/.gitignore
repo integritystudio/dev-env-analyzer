@@ -5,6 +5,9 @@ node_modules/
 build/
 dist/
 
+# Persisted OAuth clients and tokens
+.data/
+
 # Environment variables
 .env
 .env.local

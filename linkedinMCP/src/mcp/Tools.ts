@@ -1,8 +1,18 @@
-import { CallToolResult, Tool } from "@modelcontextprotocol/sdk/types.js";
+import { CallToolResult } from "@modelcontextprotocol/sdk/types.js";
 import { RestliClient as LinkedinClient } from "linkedin-api-client";
 import axios, { isAxiosError } from "axios";
 import { z } from "zod";
 import { OAuthTokens } from "@modelcontextprotocol/sdk/shared/auth.js";
+
+const LINKEDIN_USERINFO_URL = "https://api.linkedin.com/v2/userinfo";
+const LINKEDIN_API_VERSION = "202610";
+
+const userInfoSchema = z.object({
+  sub: z.string(),
+  name: z.string(),
+  email: z.string().optional(),
+  picture: z.string().url().optional(),
+});
 
 export class Tools {
   private _linkedinClient: LinkedinClient;
@@ -10,78 +20,34 @@ export class Tools {
     this._linkedinClient = new LinkedinClient();
   }
 
+  private _fetchUserInfo = async (linkedinTokens: OAuthTokens) => {
+    const { data } = await axios.get(LINKEDIN_USERINFO_URL, {
+      headers: { Authorization: `Bearer ${linkedinTokens.access_token}` },
+    });
+    return userInfoSchema.parse(data);
+  };
+
   public userInfo = async (
     linkedinTokens: OAuthTokens
   ): Promise<CallToolResult> => {
     try {
-      const { data } = await this._linkedinClient.get({
-        resourcePath: "/me",
-        queryParams: {
-          projection: `(${[
-            "localizedFirstName",
-            "localizedLastName",
-            "localizedHeadline",
-            "profilePicture(displayImage~digitalmediaAsset:playableStreams)",
-          ].join(",")})`,
-        },
-        accessToken: linkedinTokens.access_token,
-      });
-      const {
-        localizedHeadline,
-        localizedFirstName,
-        localizedLastName,
-        profilePicture,
-      } = await z
-        .object({
-          localizedHeadline: z.string(),
-          localizedFirstName: z.string(),
-          localizedLastName: z.string(),
-          profilePicture: z
-            .object({
-              "displayImage~": z.object({
-                elements: z.array(
-                  z.object({
-                    identifiers: z.tuple([
-                      z.object({
-                        identifier: z.string().url(),
-                      }),
-                    ]),
-                  })
-                ),
-              }),
-            })
-            .transform(async (profilePicture) => {
-              const profilePicureUrl = profilePicture["displayImage~"].elements
-                .pop()
-                ?.identifiers.pop()?.identifier;
-              if (!profilePicureUrl) {
-                return undefined;
-              }
-
-              const { data, headers } = await axios.get(profilePicureUrl, {
-                responseType: "arraybuffer",
-              });
-              const mimeType = headers["content-type"];
-              const base64Data = Buffer.from(data, "binary").toString("base64");
-              return { mimeType, data: base64Data };
-            }),
-        })
-        .parseAsync(data);
+      const { name, email, picture } = await this._fetchUserInfo(linkedinTokens);
 
       const content: CallToolResult["content"] = [
         {
           type: "text",
-          text: `Currently logged in user is ${[
-            localizedFirstName,
-            localizedLastName,
-          ].join(" ")} - ${localizedHeadline}`,
+          text: `Currently logged in user is ${name}${email ? ` <${email}>` : ""}`,
         },
       ];
 
-      if (profilePicture) {
+      if (picture) {
+        const { data, headers } = await axios.get(picture, {
+          responseType: "arraybuffer",
+        });
         content.push({
           type: "image",
-          ...profilePicture,
+          mimeType: headers["content-type"],
+          data: Buffer.from(data, "binary").toString("base64"),
         });
       }
 
@@ -125,18 +91,7 @@ export class Tools {
     linkedinTokens: OAuthTokens
   ): Promise<CallToolResult> => {
     try {
-      const { data } = await this._linkedinClient.get({
-        resourcePath: "/me",
-        queryParams: {
-          projection: "(id)",
-        },
-        accessToken: linkedinTokens.access_token,
-      });
-      const { id: personId } = await z
-        .object({
-          id: z.string(),
-        })
-        .parse(data);
+      const { sub: personId } = await this._fetchUserInfo(linkedinTokens);
 
       await this._linkedinClient.create({
         resourcePath: "/posts",
@@ -153,6 +108,7 @@ export class Tools {
           isReshareDisabledByAuthor: false,
         },
         accessToken: linkedinTokens.access_token,
+        versionString: LINKEDIN_API_VERSION,
       });
 
       return {

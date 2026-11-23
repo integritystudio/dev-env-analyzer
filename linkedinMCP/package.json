@@ -25,9 +25,9 @@
   "author": "Alyshia Ledlie",
   "license": "MIT",
   "scripts": {
-    "start": "node build/index.js",
+    "start": "node --env-file-if-exists=.env build/index.js",
     "build": "tsc && chmod +x build/index.js",
-    "dev": "tsc && node build/index.js",
+    "dev": "tsc && node --env-file-if-exists=.env build/index.js",
     "lint": "tsc --noEmit"
   },
   "dependencies": {

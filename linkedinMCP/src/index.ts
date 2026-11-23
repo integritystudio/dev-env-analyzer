@@ -77,7 +77,18 @@ server.tool(
   }
 );
 
-app.get("/callback", async ({ query: { code, state } }, res) => {
+app.get("/callback", async ({ query }, res) => {
+  const { code, state, error, error_description: errorDescription } = query;
+  if (typeof error === "string") {
+    console.error(`LinkedIn authorization error: ${error} ${errorDescription ?? ""}`);
+    const detail = typeof errorDescription === "string" ? ` - ${errorDescription}` : "";
+    res
+      .status(400)
+      .type("text/plain")
+      .send(`LinkedIn authorization failed: ${error}${detail}`);
+    return;
+  }
+
   if (
     !code ||
     !state ||

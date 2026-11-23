@@ -13,7 +13,7 @@ import { SessionsStore } from "./SessionsStore.js";
 import { TokensStore } from "./TokenStore.js";
 
 export class OAuthServerProvider implements OAuthServerProviderInterface {
-  private _LINKEDIN_SCOPES = ["r_basicprofile", "w_member_social"];
+  private _LINKEDIN_SCOPES = ["openid", "profile", "email", "w_member_social"];
   private _linkedinAuthClient: LinkedinAuthClient;
 
   private _clientsStore: ClientsStore;
@@ -70,6 +70,7 @@ export class OAuthServerProvider implements OAuthServerProviderInterface {
           `OAuthServerProvider callback error: No session found for state ${state}`
         );
         res.status(400).send("Bad request");
+        return;
       }
 
       const linkedinTokens =

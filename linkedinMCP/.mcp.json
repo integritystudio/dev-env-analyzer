@@ -13,7 +13,7 @@
         "/Users/alyshialedlie/code/is-internal/linkedin-mcpserver/build/index.js"
       ]
     },
-    "linkedinMCP": {
+    "linkedin": {
       "type": "sse",
       "url": "http://localhost:3001/sse"
     }
