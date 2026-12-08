@@ -4,3 +4,6 @@
 [submodule "firefly-finance"]
 	path = firefly-finance
 	url = git@github.com:aledlie/firefly-iii.git
+[submodule "finance-ledger"]
+	path = finance-ledger
+	url = git@github.com:aledlie/finance-ledger.git
